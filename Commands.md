@@ -4,7 +4,7 @@ Console commands can be built via the IConsoleCommand interface.
 
 The following is an example of a command:
 
-``` class MovePlayerCommand:IConsoleCommand { public string Name { get { return "move"; } }
+```cs class MovePlayerCommand:IConsoleCommand { public string Name { get { return "move"; } }
 
     public string Description
     {
